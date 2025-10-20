@@ -1,0 +1,26 @@
+[
+  {
+    "userId": "9d388672-bd58-4df5-8fdc-cbead2df0920",
+    "name": "وسيط التجارة الأول",
+    "type": "intermediary",
+    "email": "first@intermediary.com",
+    "phone": "+966541234567",
+    "initialBalance": "10000.00",
+    "currentBalance": "8500.00",
+    "id": "9550cd01-d080-4624-bd22-05d0982bf802",
+    "createdAt": "2025-10-19T17:59:11.642Z",
+    "updatedAt": "2025-10-19T17:59:11.642Z"
+  },
+  {
+    "userId": "9d388672-bd58-4df5-8fdc-cbead2df0920",
+    "name": "الممول العربي",
+    "type": "financer",
+    "email": "arab@financer.com",
+    "phone": "+966561234567",
+    "initialBalance": "50000.00",
+    "currentBalance": "45000.00",
+    "id": "deacb9c4-281d-492c-ad0e-b8fac42a0d79",
+    "createdAt": "2025-10-19T17:59:11.649Z",
+    "updatedAt": "2025-10-19T17:59:11.649Z"
+  }
+]

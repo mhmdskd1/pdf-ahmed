@@ -1,0 +1,22 @@
+[
+  {
+    "username": "admin",
+    "email": "admin@system.com",
+    "password": "$2b$10$K8BpM7f7gJxYQQxKJqKdz.aY3jYvX1rZMpJRNs4.MsrKqtJKJGYTO",
+    "fullName": "مدير النظام",
+    "role": "admin",
+    "permissions": [
+      "system_settings",
+      "manage_users",
+      "view_reports",
+      "manage_companies",
+      "manage_clients",
+      "manage_invoices",
+      "manage_finance"
+    ],
+    "isActive": true,
+    "id": "9d388672-bd58-4df5-8fdc-cbead2df0920",
+    "createdAt": "2025-10-19T17:59:11.597Z",
+    "updatedAt": "2025-10-19T17:59:11.597Z"
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "userId": "9d388672-bd58-4df5-8fdc-cbead2df0920",
+    "name": "أحمد محمد",
+    "address": "الرياض، المملكة العربية السعودية",
+    "iban": "SA0380000000608010167519",
+    "email": "ahmed@example.com",
+    "phone": "+966501234567",
+    "isEuClient": false,
+    "id": "498ed28e-fc91-4a74-a975-ce8bf8941986",
+    "createdAt": "2025-10-19T17:59:11.620Z",
+    "updatedAt": "2025-10-19T17:59:11.620Z"
+  },
+  {
+    "userId": "9d388672-bd58-4df5-8fdc-cbead2df0920",
+    "name": "فاطمة علي",
+    "address": "جدة، المملكة العربية السعودية",
+    "iban": "SA0380000000608010167520",
+    "email": "fatima@example.com",
+    "phone": "+966507654321",
+    "isEuClient": false,
+    "id": "86795152-c534-4c02-985a-b9dda9dec076",
+    "createdAt": "2025-10-19T17:59:11.627Z",
+    "updatedAt": "2025-10-19T17:59:11.627Z"
+  },
+  {
+    "userId": "9d388672-bd58-4df5-8fdc-cbead2df0920",
+    "name": "شركة المستقبل التقني",
+    "address": "الدمام، المملكة العربية السعودية",
+    "iban": "SA0380000000608010167521",
+    "email": "future@tech.com",
+    "phone": "+966551234567",
+    "isEuClient": false,
+    "id": "d985d7a7-2621-400d-82e9-049d02393086",
+    "createdAt": "2025-10-19T17:59:11.636Z",
+    "updatedAt": "2025-10-19T17:59:11.636Z"
+  }
+]

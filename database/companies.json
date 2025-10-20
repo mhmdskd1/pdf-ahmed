@@ -1,0 +1,20 @@
+[
+  {
+    "userId": "9d388672-bd58-4df5-8fdc-cbead2df0920",
+    "name": "شركة النور للتجارة",
+    "address": "الرياض، المملكة العربية السعودية",
+    "emailInfo": "info@alnoor.com.sa",
+    "id": "9526688e-afbc-47e6-814d-07d2143fc9b2",
+    "createdAt": "2025-10-19T17:59:11.606Z",
+    "updatedAt": "2025-10-19T17:59:11.606Z"
+  },
+  {
+    "userId": "9d388672-bd58-4df5-8fdc-cbead2df0920",
+    "name": "مؤسسة الخليج للأعمال",
+    "address": "جدة، المملكة العربية السعودية",
+    "emailInfo": "contact@gulf-business.com",
+    "id": "a66ed986-723f-452e-bfa7-a1161eb41659",
+    "createdAt": "2025-10-19T17:59:11.614Z",
+    "updatedAt": "2025-10-19T17:59:11.614Z"
+  }
+]
